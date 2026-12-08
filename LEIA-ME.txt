@@ -1,0 +1,63 @@
+SITE — VANESSA SANDER | MENTORIA SISTÊMICA & REGULAÇÃO EMOCIONAL
+Domínio: https://euvanessasander.com
+
+Conteúdo:
+- index.html: página única (one-page) com dados estruturados (JSON-LD) para Google e assistentes de IA.
+- assets/css/site.css e assets/js/site.js: visual (paleta oficial) e comportamento.
+- assets/img: fotos do álbum da Vanessa em WebP (as .jpg ficam como reserva), assinatura tipográfica
+  (logo-vanessa-sander.png em #023544 e logo-vanessa-sander-areia.png para o rodapé), ícones e
+  imagem de compartilhamento (og-image.jpg).
+- favicon.ico, site.webmanifest: ícones do navegador/celular (letra "V" da assinatura).
+- robots.txt, sitemap.xml: orientação para buscadores (robôs de IA liberados).
+- llms.txt: resumo em texto para assistentes de IA (ChatGPT, Claude, Perplexity etc.).
+- .htaccess: HTTPS, redireciona www -> sem www, cache e segurança (Hostinger).
+- A pasta videos/ (se existir) é sobra do projeto anterior e NÃO deve ser publicada.
+
+PUBLICAÇÃO NA HOSTINGER:
+1. Envie para public_html: index.html, .htaccess, favicon.ico, site.webmanifest, robots.txt,
+   sitemap.xml, llms.txt e a pasta assets/.
+2. DNS — ATENÇÃO AOS E-MAILS (Google Workspace):
+   - Se o site e o domínio estão na mesma conta Hostinger, basta conectar o domínio ao plano de
+     hospedagem: só os registros A (@) e CNAME (www) mudam.
+   - Altere APENAS: registro A de "@" (IP da hospedagem) e CNAME de "www".
+   - NÃO apague nem edite: registros MX do Google (smtp.google.com / aspmx.l.google.com...),
+     TXT do SPF (v=spf1 include:_spf.google.com ~all), TXT/CNAME do DKIM (google._domainkey)
+     e o TXT do DMARC, se existir.
+   - Antes de mexer, tire um print da zona DNS atual. Depois, envie um e-mail de teste para
+     contato@euvanessasander.com e responda a partir dele.
+3. Ative o SSL gratuito no painel (hPanel > Segurança > SSL) antes de usar o .htaccess
+   (ele força HTTPS).
+4. Teste todos os botões: formulário, WhatsApp, Eduzz, vídeo, Instagram, YouTube e e-mail.
+
+PENDÊNCIAS (já marcadas no index.html com "PENDENTE"):
+- Link Eduzz do "Desafio da Presença" (R$ 49,90) — hoje o botão aparece como "Em breve" com
+  link "Avise-me no lançamento" pelo WhatsApp.
+- Link Eduzz do "Detox Emocional" (R$ 49,90) — idem.
+  Ao receber os links, atualizar também o llms.txt e o JSON-LD (hasOfferCatalog).
+- Link do PDF do TCC no Drive (botão "Ler Pesquisa Completa").
+- Link do PDF de degustação do livro "Mentes Atípicas" (botão "Ler Primeiras Páginas").
+  Nos links do Drive, deixe o compartilhamento como "Qualquer pessoa com o link: Leitor".
+- Widget de avaliações do Google Meu Negócio (div "avaliacoes-google" na seção de depoimentos).
+- Fonte Woodland (títulos): é uma fonte licenciada e não está no Google Fonts. Enviar o arquivo
+  (de preferência .woff2) para assets/fonts/woodland.woff2 e descomentar a linha indicada no topo
+  do site.css. Enquanto isso, os títulos usam Fraunces (Google Fonts).
+
+PONTOS PARA VALIDAR COM A VANESSA:
+- O briefing chama o método de "Método PSDA" (seção 3) e de "Método OPSA" (Sobre e credenciais).
+  O site está como no briefing; confirmar se é o mesmo método e unificar o nome.
+- Textos de ligação que não vieram no briefing e foram escritos para o site: subtítulo da seção
+  "Frentes de Atuação", bloco do vídeo da mentoria, cabeçalho de "Jornadas", descrição curta do
+  "Detox Emocional", chamada final e a linha "Os atendimentos não substituem acompanhamento médico
+  ou psicológico" no rodapé.
+- Depoimentos estão sem nome (só "relato de participante"); se as pessoas autorizarem, incluir
+  nome ou iniciais aumenta a credibilidade.
+- A foto da turma do Volley Flow mostra várias pessoas: confirmar autorização de uso de imagem.
+- Versão em inglês: como ela atende em inglês, vale considerar uma página /en/ no futuro.
+
+DEPOIS DE PUBLICAR (SEO):
+- Google Search Console: adicionar o domínio e enviar o sitemap.xml.
+- Bing Webmaster Tools: importar do Search Console (o Bing alimenta o ChatGPT e o Copilot).
+- Perfil da Empresa no Google: colocar https://euvanessasander.com como site.
+- Bio do Instagram e descrição do canal do YouTube: apontar para o site.
+- Testar os dados estruturados em https://search.google.com/test/rich-results
+- Testar a prévia de compartilhamento colando o link no WhatsApp.

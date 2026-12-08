@@ -1,0 +1,13 @@
+{
+  "name": "Vanessa Sander · Mentoria Sistêmica & Regulação Emocional",
+  "short_name": "Vanessa Sander",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fdf9f5",
+  "theme_color": "#023544",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
